@@ -1,0 +1,37 @@
+package com.usuario.service.modelos;
+
+public class Moto {
+
+	private String marca;
+	private String modelo;
+	private Long usuarioId;
+
+	public Long getUsuarioId() {
+		return usuarioId;
+	}
+
+	public void setUsuarioId(Long usuarioId) {
+		this.usuarioId = usuarioId;
+	}
+
+	public String getMarca() {
+		return marca;
+	}
+
+	public String getModelo() {
+		return modelo;
+	}
+
+	public void setMarca(String marca) {
+		this.marca = marca;
+	}
+
+	public void setModelo(String modelo) {
+		this.modelo = modelo;
+	}
+
+	public Moto() {
+		super();
+	}
+
+}

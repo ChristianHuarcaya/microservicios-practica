@@ -9,5 +9,5 @@ spring:
       server:
         git:
           uri: https://github.com/ChristianHuarcaya/microservicios-practica
-          default-label: main
+          default-label: eureka 
           search-paths: config-data

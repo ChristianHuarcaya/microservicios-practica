@@ -1,3 +1,17 @@
 server:
-  port: 8080
+  port: 8080  # Puerto donde se levantará el microservicio Carro
 
+spring:
+  application:
+    name: carro-service  # Nombre con el que se registrará en Eureka
+
+eureka:
+  client:
+    fetch-registry: true       # Este sí descarga la info del registry de Eureka
+    register-with-eureka: true # Se registra en Eureka
+    service-url:
+      defaultZone: http://localhost:8082/eureka  # Dirección del servidor Eureka
+
+  instance:
+    hostname: localhost
+.

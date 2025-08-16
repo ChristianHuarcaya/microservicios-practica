@@ -1,2 +1,16 @@
 server:
-  port: 8082
+  port: 8083  # Puerto distinto a Eureka y otros microservicios
+
+spring:
+  application:
+    name: usuario-service  # Nombre con el que se registrará en Eureka
+
+eureka:
+  client:
+    fetch-registry: true        # Consultará a Eureka por otros servicios
+    register-with-eureka: true  # Se registrará en Eureka
+    service-url:
+      defaultZone: http://localhost:8082/eureka  # Dirección del Eureka Server
+
+  instance:
+    hostname: localhost

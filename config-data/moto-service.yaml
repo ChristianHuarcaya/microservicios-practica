@@ -1,2 +1,16 @@
 server:
-  port: 8081
+  port: 8081  # Puerto donde se levantará el microservicio Moto
+
+spring:
+  application:
+    name: moto-service  # Nombre del microservicio en el ecosistema
+
+eureka:
+  client:
+    fetch-registry: true        # Este microservicio consultará a Eureka por otros servicios
+    register-with-eureka: true  # Se registrará en Eureka
+    service-url:
+      defaultZone: http://localhost:8082/eureka  # Dirección del Eureka Server
+
+  instance:
+    hostname: localhost
